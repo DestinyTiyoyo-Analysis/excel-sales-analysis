@@ -27,7 +27,7 @@ This section highlights the major findings from the analysis.
 ## Dashboard
 
 The project includes an interactive Excel dashboard designed to present key performance indicators and sales insights in a clear and understandable format.
-![Sales Analysis Dashboard](Screenshot 2026-12-21 093943.png)
+![Sales Analysis Dashboard](Screenshot%202026-12-21%20093943.png)
 
 ## Conclusion
 
